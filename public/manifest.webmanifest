@@ -1,0 +1,16 @@
+{
+  "name": "Light & Logic — CS Curriculum",
+  "short_name": "Light & Logic",
+  "description": "Computer Science, History & Discernment in an Age of AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#1e2d3d",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

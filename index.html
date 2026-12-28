@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="atelier">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        var valid = { atelier: 'light', blueprint: 'light', nocturne: 'dark', meadow: 'light' };
+        try {
+          var saved = localStorage.getItem('ll-theme');
+          if (saved && valid[saved]) {
+            document.documentElement.setAttribute('data-theme', saved);
+            var meta = document.querySelector('meta[name="color-scheme"]');
+            if (meta) meta.setAttribute('content', valid[saved]);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.setAttribute('data-theme', 'nocturne');
+            var darkMeta = document.querySelector('meta[name="color-scheme"]');
+            if (darkMeta) darkMeta.setAttribute('content', 'dark');
+          }
+        } catch (e) {
+          // Storage blocked — keep default atelier theme
+        }
+      })();
+    </script>
+    <title>Light &amp; Logic — Computer Science, History &amp; Discernment in an Age of AI</title>
+    <meta
+      name="description"
+      content="An open-access interactive Computer Science curriculum for grades 7–9 exploring computing history, timeless skills, and faithful discernment in an age of AI. Taught at ZION outSchool."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
