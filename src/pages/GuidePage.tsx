@@ -46,9 +46,9 @@ ${learned || '(your own takeaway)'}`;
         <h1>Teacher &amp; Parent Guide</h1>
         <p style={{ maxWidth: '72ch' }}>
           Light &amp; Logic is designed for a small seminar (4–8 students, grades 7–9) meeting
-          Tuesdays and Wednesdays (11:50 AM–1:05 PM) with a light Friday at-home quest. Every lab
-          runs directly in the browser with zero student accounts and works offline after its first
-          visit.
+          Tuesdays and Wednesdays (11:50 AM–1:05 PM) with a light out-of-class independent quest
+          each week. Every lab runs directly in the browser with zero student accounts and works
+          offline after its first visit.
         </p>
       </section>
 
@@ -76,7 +76,7 @@ ${learned || '(your own takeaway)'}`;
             </li>
             <li>
               <strong>Family-Approved AI Partnership:</strong> When families approve AI use on
-              designated studio or Friday quests, students attach an{' '}
+              designated studio or independent quests, students attach an{' '}
               <strong>AI Transparency Log</strong> in Google Classroom.
             </li>
             <li>
@@ -108,7 +108,7 @@ ${learned || '(your own takeaway)'}`;
             </li>
             <li>
               <strong>Offline PWA Caching:</strong> Once a student opens the site, the built-in
-              Service Worker caches lessons for offline Friday study or flaky Wi-Fi.
+              Service Worker caches lessons for offline study or flaky Wi-Fi.
             </li>
             <li>
               <strong>Google Classroom Integration:</strong> Students submit artifacts, reflections,

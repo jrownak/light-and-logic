@@ -39,7 +39,7 @@ export interface WeekPlan {
   guidepost: GuidepostName;
   tuesday: SessionPlan;
   wednesday: SessionPlan;
-  fridayQuest: string;
+  independentQuest: string;
 }
 
 export const UNITS: Unit[] = [
@@ -125,7 +125,7 @@ export const WEEKS: WeekPlan[] = [
         'Wire AND, OR, NOT, and XOR gates to verify Boolean truth tables and see how circuits compute logical outcomes mechanically without understanding what they mean.',
       labId: 'logic',
     },
-    fridayQuest:
+    independentQuest:
       'Design a 5-bit light-code message for a family member, decode it together, and write three sentences on one thing you love about them that cannot be compressed into bits.',
   },
   {
@@ -156,7 +156,7 @@ export const WEEKS: WeekPlan[] = [
         'Inspect primary sources alongside plausible-sounding AI summaries to spot fabricated citations, subtle distortions, and missing provenance.',
       labId: 'truth-audit',
     },
-    fridayQuest:
+    independentQuest:
       'Run a Signal-vs.-Noise Audit on three claims from a favorite subject: trace each claim to an original primary source and record where confident wording almost hid an error.',
   },
   {
@@ -186,7 +186,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Contrast deterministic machine execution with how believers study truth out in their minds and receive spiritual confirmation that no algorithm can simulate.',
     },
-    fridayQuest:
+    independentQuest:
       'Hand-trace a 6-step register program (LOAD, ADD, STORE, HALT) and write a brief reflection on the difference between an algorithm answering a prompt and God answering a prayer.',
   },
   {
@@ -215,7 +215,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Analyze how frictionless app interfaces conceal persuasive defaults and notification loops, and practice clearing mental space to notice what matters most.',
     },
-    fridayQuest:
+    independentQuest:
       'Complete a 24-hour "Quiet Candle" challenge: silence non-essential alerts for one evening, study out one meaningful question on paper before checking a screen, and journal what changed.',
   },
 
@@ -248,7 +248,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Compare rigid `if/else` decision rules with human moral agency, examining how recommender loops steer habits when we stop choosing deliberately.',
     },
-    fridayQuest:
+    independentQuest:
       'Write an unambiguous algorithm for a real-world routine (like organizing a study desk or sorting chores) and mark the exact step where human judgment—not automation—belongs.',
   },
   {
@@ -277,7 +277,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Compare using AI to ask guiding questions against letting AI complete assignments, exploring why skipping effort weakens memory, judgment, and integrity.',
     },
-    fridayQuest:
+    independentQuest:
       'Time linear vs. binary search on a shuffled vs. sorted deck of 16 numbered cards, record your comparison counts, and draft a personal 3-rule "Learning Covenant" for using AI honestly.',
   },
   {
@@ -306,7 +306,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Examine Ken Jennings’s reflection on Watson’s speed—and design mandatory human-pause checkpoints for consequential choices in school, health, and relationships.',
     },
-    fridayQuest:
+    independentQuest:
       'Map a decision tree for a real choice ahead of you this month; highlight which facts data can inform and which branch requires prayer, counsel, and your own signature.',
   },
   {
@@ -335,7 +335,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Establish clear standards for crediting tools vs. claiming work as your own, grounding self-worth in divine identity rather than metrics or polished outputs.',
     },
-    fridayQuest:
+    independentQuest:
       'Fix a multi-bug instruction set using a written hypothesis log, then attach an honest "Tools & Assistance Note" to a short paragraph or project you created yourself.',
   },
 
@@ -368,7 +368,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Contrast technical packet acknowledgment (`SYN`/`ACK`) with human belonging ("I am because we are") and why fast messaging cannot substitute for real presence.',
     },
-    fridayQuest:
+    independentQuest:
       'Sketch how one message travels from your home to a friend through routers and packets, then write and deliver a personal, unassisted message to someone who might feel overlooked.',
   },
   {
@@ -397,7 +397,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Audit how connected apps and AI assistants log personal data, and set clear boundaries for confiding in trusted parents, friends, or leaders instead of algorithms.',
     },
-    fridayQuest:
+    independentQuest:
       'Teach public-vs.-private key exchange to a family member using paper or paint metaphors, and co-create a 3-point household privacy agreement for AI and connected devices.',
   },
   {
@@ -426,7 +426,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Examine why 24/7 chatbots feel effortlessly flattering compared to real friends—and practice Elder Gong’s commitment that no one around us feels heard more by a machine than by us.',
     },
-    fridayQuest:
+    independentQuest:
       'Audit one algorithm or feed you use regularly, identify what behavior it rewards, remove three sources of noise or contention, and invest that reclaimed hour in an in-person activity.',
   },
   {
@@ -455,7 +455,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Apply a three-part discernment filter—real vs. unreal, true vs. untrue, uplifting vs. degrading—to real-world clips and summaries during Easter week.',
     },
-    fridayQuest:
+    independentQuest:
       'Create a pocket-sized 4-question "Truth & Provenance Card" (Creator? Primary source? Incentive? Uplifting fruit?) and test it on two online claims with your family.',
   },
 
@@ -488,7 +488,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Inspect how human training data and alignment incentives produce bias, sycophancy, and confident hallucinations—contrasted with God, who never hallucinates.',
     },
-    fridayQuest:
+    independentQuest:
       'Test a tricky factual prompt where a statistical model is tempted to guess or agree too easily; document the flaw and explain in plain terms why prediction is not knowledge.',
   },
   {
@@ -517,7 +517,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Explore light pollution (Bortle classes 1–9), Parowan Gap’s covenant of stewardship, and how stepping away from screen glare restores awe for the real world.',
     },
-    fridayQuest:
+    independentQuest:
       'Spend one screen-free hour outdoors observing plants, clouds, or night stars; write a field observation noting one detail AI could label for you, but only your senses could live.',
   },
   {
@@ -546,7 +546,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Reflect on Alexander Hamilton’s birthplace and the teacher who believed any student could change the world—measuring AI by whether it enlarges human possibility.',
     },
-    fridayQuest:
+    independentQuest:
       'Interview a family member or neighbor about an everyday bottleneck they face, and sketch one helpful, respectful tech idea paired with one boundary keeping people in control.',
   },
   {
@@ -575,7 +575,7 @@ export const WEEKS: WeekPlan[] = [
       summary:
         'Draft a 1-page personal charter across Thou, I, They, and It—naming your guidelines for relying on the Spirit, practicing wisdom, and choosing trusted sources.',
     },
-    fridayQuest:
+    independentQuest:
       'Share your Capstone Artifact and 1-page Charter with your family or class, including the three truths Elder Gong invited us to post visibly: child of God, child of the covenant, disciple of Jesus Christ.',
   },
 ];

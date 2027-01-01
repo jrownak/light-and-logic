@@ -21,13 +21,13 @@ export function RoadmapPage({ onNavigate }: RoadmapPageProps) {
   return (
     <div className="stack-lg">
       <section className="stack-sm">
-        <span className="eyebrow">16-Week Standalone Semester · Tue/Wed 11:50–1:05 PM + Fri Quest</span>
+        <span className="eyebrow">16-Week Standalone Semester · Tue/Wed 11:50–1:05 PM + Independent Quest</span>
         <h1>Semester Curriculum Map</h1>
         <p style={{ maxWidth: '72ch' }}>
           Starting <strong>Tue Jan 5 &amp; Wed Jan 6, 2027</strong>. Every Tuesday explores CS
           history and core concepts through discovery; every Wednesday shifts into hands-on
-          building and Socratic debrief; every Friday offers a 30–45 minute reflection or extension
-          quest.
+          building and Socratic debrief; each week also includes a 30–45 minute out-of-class
+          independent quest.
         </p>
 
         <div className="row-wrap" role="group" aria-label="Filter weeks by unit">
@@ -157,10 +157,10 @@ export function RoadmapPage({ onNavigate }: RoadmapPageProps) {
 
                   <div className="card stack-sm">
                     <span className="eyebrow" style={{ marginBottom: 0 }}>
-                      Friday · At-Home Quest (30–45m)
+                      Independent Quest (30–45m · Out of Class)
                     </span>
                     <p className="small" style={{ margin: 0 }}>
-                      {week.fridayQuest}
+                      {week.independentQuest}
                     </p>
                     <p className="small muted" style={{ margin: 0 }}>
                       <strong>Evergreen Anchor:</strong> {week.scriptureAnchor.theme}
